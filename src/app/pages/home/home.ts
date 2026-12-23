@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Header } from './components/header/header';
 
 @Component({
   imports: [],
