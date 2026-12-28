@@ -14,8 +14,14 @@
                 </ul>
             </nav>
             <div class="header__button-div">
-                <button class="header__de-button">DE</button>
-                <button class="header__en-button">EN</button>
+                <label class="header__language-button">
+                    <input type="radio" name="language" value="de" [checked]="selectedLanguage === 'de'" (change)="selectedLanguage = 'de'">
+                    DE
+                </label>
+                <label class="header__language-button">
+                    <input type="radio" name="language" value="en" [checked]="selectedLanguage === 'en'" (change)="selectedLanguage = 'en'">
+                    EN
+                </label>
             </div>
         </div>
     </div>
@@ -34,9 +40,9 @@
     <div class="header__social-wrapper">
         <div class="header__green-line"></div>
         <div class="header__social-links">
-            <img src="/images/icons/github-button.png" alt="GitHub">
-            <img src="/images/icons/email-button.png" alt="E-Mail">
-            <img src="/images/icons/linkedin-button.png" alt="LinkedIn">
+            <img class="header__social-link" src="/images/icons/github-button.png" alt="GitHub">
+            <img class="header__social-link" src="/images/icons/email-button.png" alt="E-Mail">
+            <img class="header__social-link" src="/images/icons/linkedin-button.png" alt="LinkedIn">
         </div>
     </div>
 </main>
