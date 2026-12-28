@@ -11,6 +11,9 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
+        box-sizing: border-box;
+        padding-left: 100px;
+        padding-right: 90px;
     }
 
     &__first-name{
@@ -184,12 +187,13 @@
     &__social-wrapper {
         display: flex;
         align-items: center;
+        justify-content: space-between;
         width: 100%;
         position: relative;
         margin-bottom: 91px;
     }
 
-    &__green-line {
+    &__green-line-widescreen {
         position: absolute;
         right: calc(100%);
         width: 100vw;
@@ -201,17 +205,42 @@
     &__social-links {
         display: flex;
         align-items: center;
-        gap: 20px;
-        margin-left: 42px;
+        gap: 42px;
     }
 
     &__social-link{
         cursor: pointer;
-        
+
         &:hover{
             transition: transform 200ms ease-in-out;
             transform: scale(1.3);
         }
+    }
+
+    &__scroll-down-flexbox {
+        display: flex;
+        align-items: center;
+        position: absolute;
+        right: 15px;
+        bottom: 90px;
+        rotate: 90deg;
+    }
+
+    &__scroll-down-headline {
+        @include poppins(400);
+        font-size: 23px;
+        line-height: 120%;
+        letter-spacing: 1%;
+        color: #FFFFFF;
+        margin: 0;
+        width: 133px;
+    }
+
+    &__scroll-down-icon {
+        height: 16px;
+        width: 15.56px;
+        rotate: -90deg;
+        margin-left: 7px;
     }
 
 }
