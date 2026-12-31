@@ -44,7 +44,7 @@
         line-height: 120%;
         letter-spacing: 0%;
         margin-top: 25px;
-        margin-bottom: 0px;
+        margin-bottom: 35px;
     }
 
     &__logo-text-div{
@@ -56,5 +56,60 @@
         line-height: 120%;
         letter-spacing: 0%;
         max-width: 481px;
+    }
+
+    &__text-description-location{
+        max-width: 407px;
+        margin-top: 0px;
+        margin-bottom: 24px;
+    }
+
+    &__text-description-bulb{
+        max-width: 407px;
+        margin-top: 0px;
+        margin-bottom: 24px;
+    }
+
+    &__text-description-puzzle{
+        max-width: 407px;
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+
+    &__logo-location{
+        margin-bottom: 24px;
+        margin-right: 16px;
+    }
+
+    &__logo-bulb{
+        margin-right: 16px;
+        margin-bottom: 24px;
+    }
+
+    &__logo-puzzle{
+        margin-right: 16px;
+    }
+
+    &__photo-div{
+        position: relative;
+    }
+
+    &__profile-photo{
+        position: relative;
+        z-index: 2;
+    }
+
+    &__purple-shadow-profile{
+        z-index: 1;
+        position: absolute;
+        right: 200px;
+        top: 15%;
+    }
+
+    &__green-shadow-profile{
+        z-index: 1;
+        position: absolute;
+        left: 200px;
+        top: 15%;
     }
 }
