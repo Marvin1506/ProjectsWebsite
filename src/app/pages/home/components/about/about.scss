@@ -1,5 +1,60 @@
 @use '../../../../../styles/abstracts/mixins' as *;
 
 .about{
-    
+    min-height: 100vh;
+    max-height: 100vh;
+    display: flex;
+    align-items: start;
+
+    &__about-me-photo-flexbox{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        box-sizing: border-box;
+        padding-left: 50px;
+        padding-right: 50px; 
+    }
+
+    &__about-me-headline{
+        @include poppins(700);
+        color: #FFFFFF;
+        font-size: 90px;
+        line-height: 120%;
+        letter-spacing: 0%;
+        margin-top: 0px;
+        margin-bottom: 0px;
+        max-width: 481px;
+    }
+
+    &__about-me-description{
+        @include poppins(400);
+        color: #FFFFFF;
+        font-size: 16px;
+        line-height: 120%;
+        letter-spacing: 0%;
+        margin-top: 35px;
+        margin-bottom: 0px;
+        max-width: 481px;
+    }
+
+    &__about-me-connect-text{
+        @include poppins(400);
+        color: #FFFFFF;
+        font-size: 16px;
+        line-height: 120%;
+        letter-spacing: 0%;
+        margin-top: 25px;
+        margin-bottom: 0px;
+    }
+
+    &__logo-text-div{
+        display: flex;
+        align-items: center;
+        @include poppins(400);
+        color: #FFFFFF;
+        font-size: 16px;
+        line-height: 120%;
+        letter-spacing: 0%;
+        max-width: 481px;
+    }
 }
