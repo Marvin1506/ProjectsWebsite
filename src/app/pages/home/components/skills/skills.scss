@@ -1,0 +1,95 @@
+@use '../../../../../styles/abstracts/mixins' as *;
+.skills{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 3;
+    margin-top: 90px;
+    box-sizing: border-box;
+    padding-right: 90px;
+    padding-left: 98px;
+
+    &__logo-skill-text-flexbox{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &__logos-div{
+        display: flex;
+    }
+
+    &__logo-skill-text{
+        @include poppins(700);
+        font-size: 16px;
+        line-height: 120%;
+        letter-spacing: 0%;
+        color: #FFFFFF;
+        text-align: center;
+    }
+
+    &__html-div{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-right: 80px;
+        max-width: 80px;
+        width: 80px;
+    }
+
+    &__logo-row-flexbox{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__logo-row-flexbox-learning{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: 80px;
+    }
+
+    &__css-div{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-right: 80px;
+        max-width: 80px;
+        width: 80px;
+    }
+
+    &__js-div{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-right: 80px;
+        max-width: 80px;
+        width: 80px;
+    }
+
+    &__ts-div{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-right: 80px;
+        max-width: 80px;
+        width: 80px;
+    }
+
+    &__skills-text-div{
+        min-width: 560px;
+        width: 560px;
+    }
+
+    &__skills-headline{
+        @include poppins(700);
+        font-size: 90px;
+        line-height: 120%;
+        letter-spacing: 0%;
+        color: #FFFFFF;
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+}
