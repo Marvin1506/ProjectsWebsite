@@ -11,8 +11,9 @@
         display: flex;
         justify-content: space-between;
         box-sizing: border-box;
-        padding-left: 50px;
-        padding-right: 50px; 
+        margin-top: 100px;
+        padding-left: 100px;
+        padding-right: 110px; 
     }
 
     &__about-me-headline{
@@ -102,14 +103,14 @@
     &__purple-shadow-profile{
         z-index: 1;
         position: absolute;
-        right: 200px;
+        right: 150px;
         top: 15%;
     }
 
     &__green-shadow-profile{
         z-index: 1;
         position: absolute;
-        left: 200px;
+        left: 150px;
         top: 15%;
     }
 }
